@@ -1,0 +1,10 @@
+
+{
+  "name": "practica-final-devops-cicd",
+  "version": "1.0.0",
+  "description": "Proyecto final DevOps con temática mágica de Hogwarts",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
